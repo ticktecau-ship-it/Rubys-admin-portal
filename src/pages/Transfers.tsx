@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { supabase } from '../lib/supabase';
-import { Package, RefreshCw, Filter, X, Check, Send, Ban } from 'lucide-react';
+import { Package, RefreshCw, Filter, Check, Send, Ban } from 'lucide-react';
 
 interface Transfer {
   id: string;
@@ -319,6 +319,8 @@ export default function Transfers() {
     </div>
   );
 }
+
+
 
 
 

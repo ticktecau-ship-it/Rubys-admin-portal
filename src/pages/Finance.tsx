@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { supabase } from '../lib/supabase';
-import { DollarSign, ArrowRightLeft, RefreshCw, TrendingUp, Building2, AlertCircle } from 'lucide-react';
+import { DollarSign, ArrowRightLeft, RefreshCw, Building2, AlertCircle } from 'lucide-react';
 
 interface TransferSummary {
   from_location_id: string;

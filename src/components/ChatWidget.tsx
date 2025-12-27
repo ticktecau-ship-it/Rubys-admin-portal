@@ -15,10 +15,10 @@ interface Message {
 
 interface ChatWidgetProps {
   currentUserId: string;
-  currentUserName: string;
+  currentUserName?: string;
 }
 
-export default function ChatWidget({ currentUserId, currentUserName }: ChatWidgetProps) {
+export default function ChatWidget({ currentUserId }: ChatWidgetProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [isMinimized, setIsMinimized] = useState(false);
   const [messages, setMessages] = useState<Message[]>([]);
@@ -257,6 +257,8 @@ export default function ChatWidget({ currentUserId, currentUserName }: ChatWidge
     </div>
   );
 }
+
+
 
 
 

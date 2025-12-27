@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { supabase } from '../lib/supabase';
-import { Package, Search, RefreshCw, MapPin, DollarSign, Archive, Edit, Trash2, Plus, Settings, AlertCircle } from 'lucide-react';
+import { Package, Search, RefreshCw, MapPin, DollarSign, Archive, Edit, Trash2, Plus, AlertCircle } from 'lucide-react';
 
 interface Item {
   id: string;
